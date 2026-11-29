@@ -8543,6 +8543,54 @@
           "after": "قاشق 4\nلیوان 4"
         }
       ]
+    },
+    {
+      "id": "0eecde43c266ad7c77c57f35f48afd44fc9603c0",
+      "at": "2026-11-29T04:28:54.790Z",
+      "date": "1405/09/08",
+      "time": "07:58:54",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "24",
+          "product": "همپا آلوچه",
+          "before": 20,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "aaaf686cf76c2561a558a5e804416ddb0f94d765",
+      "at": "2026-11-29T04:28:56.575Z",
+      "date": "1405/09/08",
+      "time": "07:58:56",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "32",
+          "product": "کوکی",
+          "before": 24,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "8ab33caf25ca95bae981533efe1b0e019b451e78",
+      "at": "2026-11-29T04:28:58.347Z",
+      "date": "1405/09/08",
+      "time": "07:58:58",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "44",
+          "product": "آب",
+          "before": 36,
+          "after": 0
+        }
+      ]
     }
   ]
 }
