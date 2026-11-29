@@ -8824,6 +8824,182 @@
           "after": ""
         }
       ]
+    },
+    {
+      "id": "ab03c6562f162c980aebaa39d566865d12d34f93",
+      "at": "2026-11-29T05:25:14.068Z",
+      "date": "1405/09/08",
+      "time": "08:55:14",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "11",
+          "product": "فمیلی کیک",
+          "before": 4,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "4ee551fd7ee70a0a90f9443809a5de99a2911b85",
+      "at": "2026-11-29T05:25:15.938Z",
+      "date": "1405/09/08",
+      "time": "08:55:15",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "22",
+          "product": "رول رول با کلاس",
+          "before": 24,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "a9cf9cdec8edac96594952f1bf2dcc4912d3bf26",
+      "at": "2026-11-29T05:25:17.738Z",
+      "date": "1405/09/08",
+      "time": "08:55:17",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "26",
+          "product": "توینکلز ",
+          "before": 10,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "e291d71f7d130c0b5f62fe3fbaecf123cbaead22",
+      "at": "2026-11-29T05:25:19.430Z",
+      "date": "1405/09/08",
+      "time": "08:55:19",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "28",
+          "product": "پچ‌پچ",
+          "before": 36,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "20c7df69f445c080ec441c371ea928c9151bb975",
+      "at": "2026-11-29T05:25:21.228Z",
+      "date": "1405/09/08",
+      "time": "08:55:21",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "33",
+          "product": "پاستیل",
+          "before": 20,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "3d96969e5a239b42caa8b87442be19291f1b04b2",
+      "at": "2026-11-29T05:25:23.145Z",
+      "date": "1405/09/08",
+      "time": "08:55:23",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "35",
+          "product": "کلوچه کاکائویی اکسترا",
+          "before": 10,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "d785be82014562ee442eff7cfe54893724407d00",
+      "at": "2026-11-29T05:25:25.009Z",
+      "date": "1405/09/08",
+      "time": "08:55:25",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "36",
+          "product": "بادوم زمینی روکش دار",
+          "before": 20,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "6f39ea0ce0dc3b4db5505454ed0a6eeaf4c13934",
+      "at": "2026-11-29T05:25:26.701Z",
+      "date": "1405/09/08",
+      "time": "08:55:26",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "37",
+          "product": "بادوم زمینی ",
+          "before": 20,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "364245664af655cc95c9ee417e77e5ac8af73b6b",
+      "at": "2026-11-29T05:25:28.529Z",
+      "date": "1405/09/08",
+      "time": "08:55:28",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "38",
+          "product": "رول رول",
+          "before": 12,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "93aab044f1b9b0cd48dd1a6737e404dedeb3eb74",
+      "at": "2026-11-29T05:25:30.776Z",
+      "date": "1405/09/08",
+      "time": "08:55:30",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "45",
+          "product": "های بای نادری",
+          "before": 40,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "8d8260aaadd02491d39889b681fb22df9e934631",
+      "at": "2026-11-29T05:25:32.461Z",
+      "date": "1405/09/08",
+      "time": "08:55:32",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "46",
+          "product": "معینی پور",
+          "before": 20,
+          "after": 0
+        }
+      ]
     }
   ]
 }
