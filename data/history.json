@@ -9000,6 +9000,43 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "654d6469b47a0868a659a622bd7bd6b58c042f28",
+      "at": "2026-11-30T04:39:06.691Z",
+      "date": "1405/09/09",
+      "time": "08:09:06",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "17",
+          "product": "های بای نادری بزرگ ",
+          "before": 0,
+          "after": 12
+        },
+        {
+          "field": "product",
+          "slot": "17",
+          "product": "های بای نادری بزرگ ",
+          "before": "کالباس ",
+          "after": "های بای نادری بزرگ "
+        },
+        {
+          "field": "quantity",
+          "slot": "41",
+          "product": "آب معدنی ",
+          "before": 0,
+          "after": 5
+        },
+        {
+          "field": "quantity",
+          "slot": "46",
+          "product": "معینی پور",
+          "before": 0,
+          "after": 40
+        }
+      ]
     }
   ]
 }
