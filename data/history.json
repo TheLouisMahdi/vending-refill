@@ -9240,6 +9240,38 @@
           "after": "لیوان 2"
         }
       ]
+    },
+    {
+      "id": "041f0077569b592257729443131578cf487d30f7",
+      "at": "2026-12-02T07:30:14.436Z",
+      "date": "1405/09/11",
+      "time": "11:00:14",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "11",
+          "product": "فمیلی کیک",
+          "before": 10,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "3799d2d4c8411696d05c68e0e8c4897dd24b5b50",
+      "at": "2026-12-02T07:30:21.707Z",
+      "date": "1405/09/11",
+      "time": "11:00:21",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "31",
+          "product": "وافل",
+          "before": 12,
+          "after": 0
+        }
+      ]
     }
   ]
 }
