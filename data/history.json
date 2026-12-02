@@ -9171,6 +9171,22 @@
           "after": 10
         }
       ]
+    },
+    {
+      "id": "5350d9856dbd706beefa08a7c6aecb7e2366a82b",
+      "at": "2026-12-02T06:30:31.250Z",
+      "date": "1405/09/11",
+      "time": "10:00:31",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "46",
+          "product": "معینی پور",
+          "before": 20,
+          "after": 40
+        }
+      ]
     }
   ]
 }
