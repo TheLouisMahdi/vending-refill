@@ -9304,6 +9304,38 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "3b0a58000bc4e3cc6cb20246f41e471d311b9a0d",
+      "at": "2026-12-02T07:36:32.141Z",
+      "date": "1405/09/11",
+      "time": "11:06:32",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "23",
+          "product": "همپا آلوچه",
+          "before": 30,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "b01a4eb60fb804b518dfbdac74151137fa9770c7",
+      "at": "2026-12-02T07:36:34.516Z",
+      "date": "1405/09/11",
+      "time": "11:06:34",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "26",
+          "product": "توینکلز ",
+          "before": 24,
+          "after": 0
+        }
+      ]
     }
   ]
 }
