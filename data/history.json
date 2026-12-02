@@ -9272,6 +9272,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "849ea7802332c13e6bb3e138b7568df39eb8f4a0",
+      "at": "2026-12-02T07:30:31.926Z",
+      "date": "1405/09/11",
+      "time": "11:00:31",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "32",
+          "product": "کوکی",
+          "before": 24,
+          "after": 0
+        }
+      ]
     }
   ]
 }
