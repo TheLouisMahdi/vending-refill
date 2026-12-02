@@ -9352,6 +9352,38 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "fb05c6130b1cdbef297a88bdbc1a3afba2da0f73",
+      "at": "2026-12-02T07:37:17.871Z",
+      "date": "1405/09/11",
+      "time": "11:07:17",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "38",
+          "product": "رول رول",
+          "before": 12,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "ef79e21bd673b17030f8fbcd24039daffb5a1b2f",
+      "at": "2026-12-02T07:37:21.475Z",
+      "date": "1405/09/11",
+      "time": "11:07:21",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "28",
+          "product": "پچ‌پچ",
+          "before": 24,
+          "after": 0
+        }
+      ]
     }
   ]
 }
