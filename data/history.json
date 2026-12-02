@@ -9400,6 +9400,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "a4f467bf547e6e3292dbc04b1d4ded52e7180dc1",
+      "at": "2026-12-02T07:39:57.112Z",
+      "date": "1405/09/11",
+      "time": "11:09:57",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "17",
+          "product": "های بای نادری بزرگ ",
+          "before": 12,
+          "after": 0
+        }
+      ]
     }
   ]
 }
