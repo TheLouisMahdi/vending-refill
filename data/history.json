@@ -9336,6 +9336,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "0bfd9af1d727370ab2b22bededf14da08ff98cba",
+      "at": "2026-12-02T07:36:45.046Z",
+      "date": "1405/09/11",
+      "time": "11:06:45",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "35",
+          "product": "کلوچه کاکائویی اکسترا",
+          "before": 24,
+          "after": 0
+        }
+      ]
     }
   ]
 }
