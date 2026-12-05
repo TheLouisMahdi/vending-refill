@@ -9464,6 +9464,101 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "2a9ca73ec901b46e833864bc8d6db311114f2200",
+      "at": "2026-12-05T06:45:09.472Z",
+      "date": "1405/09/14",
+      "time": "10:15:09",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "15",
+          "product": "چیپس ",
+          "before": 6,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "26",
+          "product": "توینکلز ",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "27",
+          "product": "کلوچه نادری گردویی",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "32",
+          "product": "کوکی",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "35",
+          "product": "کلوچه کاکائویی اکسترا",
+          "before": 0,
+          "after": 12
+        },
+        {
+          "field": "quantity",
+          "slot": "38",
+          "product": "رول رول",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "41",
+          "product": "آب معدنی ",
+          "before": 0,
+          "after": 36
+        },
+        {
+          "field": "quantity",
+          "slot": "45",
+          "product": "های بای نادری",
+          "before": 0,
+          "after": 36
+        },
+        {
+          "field": "quantity",
+          "slot": "57",
+          "product": "شیر موز",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "62",
+          "product": "پرو شیر ",
+          "before": 12,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "83439b526ca15e7b1588e562429e153cb0b73467",
+      "at": "2026-12-05T06:45:14.787Z",
+      "date": "1405/09/14",
+      "time": "10:15:14",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "notes",
+          "slot": "",
+          "product": "",
+          "before": "لیوان 2",
+          "after": "لیوان 4"
+        }
+      ]
     }
   ]
 }
