@@ -9559,6 +9559,211 @@
           "after": "لیوان 4"
         }
       ]
+    },
+    {
+      "id": "4b74e52c57dd319cb0b221c86b734008d76d43cb",
+      "at": "2026-12-06T15:37:23.323Z",
+      "date": "1405/09/15",
+      "time": "19:07:23",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "11",
+          "product": "بیس بیس  بزرگ",
+          "before": 0,
+          "after": 20
+        },
+        {
+          "field": "product",
+          "slot": "11",
+          "product": "بیس بیس  بزرگ",
+          "before": "فمیلی کیک",
+          "after": "بیس بیس  بزرگ"
+        },
+        {
+          "field": "quantity",
+          "slot": "13",
+          "product": "اسنک سیب زمینی",
+          "before": 4,
+          "after": 9
+        },
+        {
+          "field": "quantity",
+          "slot": "17",
+          "product": "یه پفک",
+          "before": 0,
+          "after": 15
+        },
+        {
+          "field": "product",
+          "slot": "17",
+          "product": "یه پفک",
+          "before": "های بای نادری بزرگ ",
+          "after": "یه پفک"
+        },
+        {
+          "field": "quantity",
+          "slot": "22",
+          "product": "رول رول با کلاس",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "26",
+          "product": "توینکلز ",
+          "before": 24,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "27",
+          "product": "کلوچه نادری گردویی",
+          "before": 24,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "32",
+          "product": "کوکی",
+          "before": 24,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "34",
+          "product": "ویفر نادری کوچیک",
+          "before": 0,
+          "after": 12
+        },
+        {
+          "field": "quantity",
+          "slot": "35",
+          "product": "کلوچه کاکائویی اکسترا",
+          "before": 12,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "38",
+          "product": "رول رول",
+          "before": 24,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "41",
+          "product": "آب معدنی ",
+          "before": 36,
+          "after": 4
+        },
+        {
+          "field": "quantity",
+          "slot": "45",
+          "product": "های بای نادری",
+          "before": 36,
+          "after": 15
+        },
+        {
+          "field": "quantity",
+          "slot": "48",
+          "product": "وین جوی",
+          "before": 0,
+          "after": 8
+        },
+        {
+          "field": "product",
+          "slot": "48",
+          "product": "وین جوی",
+          "before": "ترد",
+          "after": "وین جوی"
+        },
+        {
+          "field": "quantity",
+          "slot": "51",
+          "product": "کیک مز مز",
+          "before": 0,
+          "after": 20
+        },
+        {
+          "field": "product",
+          "slot": "52",
+          "product": "بیسکوییت قهوه ",
+          "before": "لاوملت",
+          "after": "بیسکوییت قهوه "
+        },
+        {
+          "field": "quantity",
+          "slot": "53",
+          "product": "بیس باکس",
+          "before": 0,
+          "after": 8
+        },
+        {
+          "field": "quantity",
+          "slot": "57",
+          "product": "شیر موز",
+          "before": 24,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "61",
+          "product": "هایپ",
+          "before": 0,
+          "after": 6
+        },
+        {
+          "field": "quantity",
+          "slot": "62",
+          "product": "پرو شیر ",
+          "before": 0,
+          "after": 12
+        },
+        {
+          "field": "quantity",
+          "slot": "63",
+          "product": "پروشیر",
+          "before": 0,
+          "after": 12
+        },
+        {
+          "field": "quantity",
+          "slot": "64",
+          "product": "پت سن ایچ",
+          "before": 0,
+          "after": 24
+        },
+        {
+          "field": "quantity",
+          "slot": "65",
+          "product": "ایس مانکی",
+          "before": 0,
+          "after": 6
+        },
+        {
+          "field": "quantity",
+          "slot": "67",
+          "product": "لایف",
+          "before": 0,
+          "after": 15
+        },
+        {
+          "field": "product",
+          "slot": "67",
+          "product": "لایف",
+          "before": "لایف با قند",
+          "after": "لایف"
+        },
+        {
+          "field": "notes",
+          "slot": "",
+          "product": "",
+          "before": "لیوان 4",
+          "after": "قهوه روبوستا  ۲ کیلو\nشکلات ۱\nمیت ۱\nلیوان ۱\n"
+        }
+      ]
     }
   ]
 }
