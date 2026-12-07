@@ -9764,6 +9764,92 @@
           "after": "قهوه روبوستا  ۲ کیلو\nشکلات ۱\nمیت ۱\nلیوان ۱\n"
         }
       ]
+    },
+    {
+      "id": "90fb77ff693e73d5b4b79234b2d13c11fa7c37ed",
+      "at": "2026-12-07T10:32:55.038Z",
+      "date": "1405/09/16",
+      "time": "14:02:55",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "13",
+          "product": "اسنک سیب زمینی",
+          "before": 9,
+          "after": 10
+        },
+        {
+          "field": "quantity",
+          "slot": "26",
+          "product": "توینکلز ",
+          "before": 0,
+          "after": 20
+        },
+        {
+          "field": "quantity",
+          "slot": "27",
+          "product": "کلوچه نادری گردویی",
+          "before": 0,
+          "after": 10
+        },
+        {
+          "field": "quantity",
+          "slot": "32",
+          "product": "کوکی",
+          "before": 0,
+          "after": 12
+        },
+        {
+          "field": "quantity",
+          "slot": "45",
+          "product": "های بای نادری",
+          "before": 15,
+          "after": 40
+        },
+        {
+          "field": "quantity",
+          "slot": "55",
+          "product": "شیر قهوه",
+          "before": 0,
+          "after": 5
+        },
+        {
+          "field": "quantity",
+          "slot": "56",
+          "product": "شیر شکلات",
+          "before": 0,
+          "after": 15
+        },
+        {
+          "field": "quantity",
+          "slot": "62",
+          "product": "پرو شیر ",
+          "before": 12,
+          "after": 0
+        },
+        {
+          "field": "quantity",
+          "slot": "64",
+          "product": "پت سن ایچ",
+          "before": 24,
+          "after": 12
+        },
+        {
+          "field": "quantity",
+          "slot": "66",
+          "product": "آیس کافی",
+          "before": 0,
+          "after": 5
+        },
+        {
+          "field": "quantity",
+          "slot": "68",
+          "product": "سن ایچ قوطی",
+          "before": 0,
+          "after": 4
+        }
+      ]
     }
   ]
 }
