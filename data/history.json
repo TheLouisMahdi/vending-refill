@@ -10423,6 +10423,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "186499a22df37918b2a1da510288ce007807c6d5",
+      "at": "2026-12-13T11:27:13.562Z",
+      "date": "1405/09/22",
+      "time": "14:57:13",
+      "operation": "record",
+      "changes": [
+        {
+          "field": "notes",
+          "slot": "",
+          "product": "",
+          "before": "لیوان 3\n",
+          "after": "\n"
+        }
+      ]
     }
   ]
 }
