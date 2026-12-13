@@ -10391,6 +10391,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "a1d15eed1a37b48ef3b4208f58dbcca780c30ee4",
+      "at": "2026-12-13T11:26:04.697Z",
+      "date": "1405/09/22",
+      "time": "14:56:04",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "65",
+          "product": "ایس مانکی",
+          "before": 6,
+          "after": 0
+        }
+      ]
     }
   ]
 }
