@@ -10231,6 +10231,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "eade4c3e7f411aeb0a66a6f84934d359daa935ec",
+      "at": "2026-12-13T11:11:25.924Z",
+      "date": "1405/09/22",
+      "time": "14:41:25",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "25",
+          "product": "همپا ادامسی",
+          "before": 24,
+          "after": 0
+        }
+      ]
     }
   ]
 }
