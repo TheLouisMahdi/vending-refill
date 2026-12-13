@@ -10263,6 +10263,22 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "2d752cabfd0bcd5952dbf62c73ced273bb88458f",
+      "at": "2026-12-13T11:12:05.630Z",
+      "date": "1405/09/22",
+      "time": "14:42:05",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "27",
+          "product": "کلوچه نادری گردویی",
+          "before": 20,
+          "after": 0
+        }
+      ]
     }
   ]
 }
