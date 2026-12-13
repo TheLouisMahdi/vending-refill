@@ -10359,6 +10359,38 @@
           "after": 0
         }
       ]
+    },
+    {
+      "id": "2c89cb9e0b7111ac9a7774a292eba27cdfd5d28d",
+      "at": "2026-12-13T11:25:22.390Z",
+      "date": "1405/09/22",
+      "time": "14:55:22",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "67",
+          "product": "لایف",
+          "before": 18,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "id": "048dc30a53c2b078063de7a8e4193efd5648a835",
+      "at": "2026-12-13T11:25:27.362Z",
+      "date": "1405/09/22",
+      "time": "14:55:27",
+      "operation": "refill",
+      "changes": [
+        {
+          "field": "quantity",
+          "slot": "68",
+          "product": "سن ایچ قوطی",
+          "before": 12,
+          "after": 0
+        }
+      ]
     }
   ]
 }
